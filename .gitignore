@@ -1,0 +1,10 @@
+node_modules/
+.env
+dist/
+.DS_Store
+
+scripts/
+
+Manual test.md
+Project_Context.md
+Quiz Master Startup.txt
